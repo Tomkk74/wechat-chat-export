@@ -1,0 +1,9 @@
+# 本地解密数据与密钥，勿提交
+decrypted/
+all_keys.json
+test_export.txt
+__pycache__/
+*.pyc
+_debug_*.py
+_vendor_wcdb/
+.wcdb-key-tool/
